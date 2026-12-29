@@ -1,0 +1,9 @@
+ZITIVA, LISTO PARA SUBIR
+
+Sube juntos estos tres archivos, en la misma carpeta:
+  index.html   el catálogo
+  panel.html   tu panel, con correo y contraseña
+  config.js    la conexión con tu base de datos
+
+config.js lleva solo la clave pública. Nunca pongas ahí la secreta.
+No subas las copias de seguridad del panel: tienen datos de tus clientes.
